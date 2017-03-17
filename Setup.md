@@ -1,2 +1,4 @@
-Circuit Schematic and Circuit Diagram  
-![alt](https://github.com/flickir2017/Midterm_PCode/blob/master/ECE387_Midterm_Schematic.JPG)
+# Circuit Schematic and Circuit Diagram  
+## Below is a circuit diagram representative of my ECE387 midterm project.
+![alt](https://github.com/flickir2017/Midterm_PCode/blob/master/ECE387_Midterm_Schematic.JPG)  
+There are a few different components used in the project. The microcontroller used is the Arduino Uno. I chose this because I already owned the Arduino Uno before starting the class and it has a lot of different functions and applications. It was particularly useful for my project because of the high number of digital pins needed. Pins 7-12 are used to provide basic application to the LCD, these are signified by the blue wires in the schematic. The red chip on the schematic is representative of the flame sensor that I used in my project. The flame sensor output was read into digital pin 2, as represented by the cyan color wires. The resistor in the circuit is a 1000 ohm resistor. This resistor was used to limit the amount of power going into the chip. When a flame is detected, the flame sensor outputs a zero the digital pin. Conversely, if no flame is detected, a one is output from the sensor.
